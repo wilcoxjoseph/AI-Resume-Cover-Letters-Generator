@@ -34,13 +34,17 @@ React frontend collects a user's job description and background details, then se
 
 ![Job Description](Screenshots/Job-Description-Details.png)
 
-### Generated Documents 1
+### Keyword Match
 
-![Generated Documents 1](Screenshots/Generated-Doc-1.png)
+![Generated Documents 1](Screenshots/Keyword-Match.png)
 
-### Generated Documents 2
+### Resume Summary
 
-![Generated Documents 2](Screenshots/Generated-Doc-2.png)
+![Generated Documents 2](Screenshots/Resume-Summary.png)
+
+### Cover Letter
+
+![Generated Documents 2](Screenshots/Cover-Letter.png)
 
 
 ## Tech Stack
