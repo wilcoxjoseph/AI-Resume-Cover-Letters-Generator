@@ -2,7 +2,7 @@
 
 An AI-powered web application that helps job seekers create tailored resumes and cover letters based on specific job descriptions. The application leverages large language models to generate professional, customized content that aligns with a user's skills and career goals.
 
-Live Demo: https://ai-resume-cover-letters-generator-ogab1jrv3.vercel.app
+Live Demo: https://ai-resume-cover-letters-generator.vercel.app/
 
 ## Features
 
